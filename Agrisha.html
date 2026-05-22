@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrisha Shop</title>
+    <link rel="stylesheet" href="Agrisha.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Agrisha Shop</h1>
+        <p>Menyediakan Bibit Sawi, Lombok, dan Gambas Berkualitas Utama</p>
+    </header>
+
+    <div class="container">
+        <main class="products-grid">
+
+            <div class="card">
+                <div class="card-img bg-sawi">Bibit Sawi</div>
+                <div class="card-content">
+                    <h3>Bibit Sawi Unggul</h3>
+                    <p class="description">Sawi hijau segar, cepat panen, tahan terhadap hama penyakit.</p>
+                    <div class="price">Rp 5.000</div>
+                    <button class="btn-add" onclick="tambahKeKeranjang('Bibit Sawi Unggul', 5000)">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img bg-lombok">Bibit Lombok</div>
+                <div class="card-content">
+                    <h3>Bibit Lombok Rawit</h3>
+                    <p class="description">Cabai rawit super pedas, buah lebat, cocok di segala cuaca.</p>
+                    <div class="price">Rp 5.000</div>
+                    <button class="btn-add" onclick="tambahKeKeranjang('Bibit Lombok Rawit', 5000)">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img bg-gambas">Bibit Gambas</div>
+                <div class="card-content">
+                    <h3>Bibit Gambas (Oyong)</h3>
+                    <p class="description">Gambas hibrida unggul, buah lurus, panjang, dan renyah.</p>
+                    <div class="price">Rp 5.000</div>
+                    <button class="btn-add" onclick="tambahKeKeranjang('Bibit Gambas (Oyong)', 5000)">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+        </main>
+
+        <aside class="cart-sidebar">
+            <h2>Keranjang Belanja</h2>
+            <div id="cart-items-container">
+                <p class="empty-cart">Keranjang masih kosong.</p>
+            </div>
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="total-harga">Rp 0</span>
+            </div>
+            <button class="btn-checkout" onclick="checkout()">Beli Sekarang</button>
+        </aside>
+    </div>
+
+    <script src="Agrisha.js"></script>
+</body>
+
+</html>
